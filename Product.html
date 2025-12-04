@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+    <link rel="stylesheet" href="Product.css">
+    <link rel="stylesheet" href="Navbar.css">
+    <link rel="stylesheet" href="Footer.css">
+        <script src="Product.js"></script>
+
+</head>
+<body onload="createProductCards()">
+    <nav class="navbar">
+        <section class="brandName">
+            <h1>AI-Mart</h1>
+        </section>
+        <section class="menus">
+            <a href="Home.html">Home</a>
+            <a href="Profile.html">Profile</a>
+            <a href="Product.html">Products</a>
+            <a href="ContactUs.html">ContactUs</a>
+        </section>
+        <section class="icons">
+            <a href="Carts.html"><i class="bi bi-cart"></i></a>
+            <i style="color: red;" class="bi bi-power"></i>
+        </section>
+    </nav>
+    <main>
+        <section id="categories">
+            <div class="category-item" onclick="filterBasedOnCategory('all', this)">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.6lRTqUVd2xfLEvdOHA5NewAAAA?cb=ucfimg2ucfimg=1&w=300&h=300&rs=1&pid=ImgDetMain&o=7&rm=3"
+               width="70px" height="70px"
+                
+                 alt=""> 
+                 <h3>All</h3>            
+            </div>
+            <div class="category-item" onclick="filterBasedOnCategory('electronics', this)">
+                <img src="https://th.bing.com/th/id/R.626764a7fea3e8bf1663f90fac575016?rik=mKDK8dH8mb%2btXQ&riu=http%3a%2f%2fimg.global.news.samsung.com%2fglobal%2fwp-content%2fuploads%2f2012%2f11%2fSamsung-Electronics-Honored_1.jpg&ehk=8XUvOpdtpWExaukejRVMXPLZ6xNQXurUa9RXuUpxv9A%3d&risl=&pid=ImgRaw&r=0"
+               width="70px" height="70px" alt="">
+                 <h3>Electronics</h3>
+            </div>
+            <div class="category-item" onclick="filterBasedOnCategory(`men's clothing`, this)">
+                <img src="https://th.bing.com/th/id/OIP.6pivfnJc8Te03oIxN5BoXgHaO0?w=130&h=150&c=6&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1"
+               width="70px" height="70px" alt="">
+                 <h3>MEN</h3>
+            </div>
+            <div class="category-item" onclick="filterBasedOnCategory(`women's clothing`, this)">
+                <img src="https://th.bing.com/th/id/OIP.z5zZmJrS4q-aKXQQFUmgogAAAA?w=192&h=268&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1"
+                width="70px" height="70px" alt="">
+                 <h3>WOMEN</h3>
+            </div>
+            <div class="category-item" onclick="filterBasedOnCategory(`kids`, this)">
+                <img src="https://c8.alamy.com/comp/2R35KBN/boy-and-girl-2R35KBN.jpg"
+               width="70px" height="70px" alt=""> 
+                <h3>KIDS</h3>
+            </div>
+            <div class="category-item" onclick="filterBasedOnCategory(`furniture`, this)">
+                <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_opt_1/a397da26206027.5635314118a9d.jpg"
+               width="70px" height="70px"  alt="">
+                <h3>Furniture</h3>
+            </div>
+            <div class="category-item" onclick="filterBasedOnCategory(`cosmetic`, this)">
+                <img src="https://th.bing.com/th/id/OIP.P-mMiabksxdY56Vggw3M7gHaE8?w=263&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1"
+               width="70px" height="70px" alt="">
+                <h3>Jewelery</h3>
+            </div>
+        </section>
+        <section id="products">
+            <!-- cards section -->
+        </section>
+    </main>
+ <footer class="footer">
+    <div class="footer-wrapper">
+
+        <!-- Newsletter Column -->
+        <div class="footer-col newsletter">
+            <h3>Newletter</h3>
+            <p class="subtext">
+                Sign up for our newsletter and get 10% off your first <br> purchase
+            </p>
+
+            <div class="email-box">
+                <span class="ltr">LTR</span>
+                <input type="text" placeholder="...Enter your e-mail" />
+                <button class="arrow-btn">↗</button>
+            </div>
+
+            <p class="terms">
+                By clicking subscribe, you agree to the
+                <a href="#">Terms of Service</a> and
+                <a href="#">Privacy Policy</a>
+                <span class="terms-box"></span>
+            </p>
+        </div>
+
+        <!-- Customer Services -->
+        <div class="footer-col">
+            <h3>Customer Services</h3>
+            <ul>
+                <li><a href="#">Shipping</a></li>
+                <li><a href="#">Return & Refund</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Orders FAQs</a></li>
+                <li><a href="#">My Wishlist</a></li>
+            </ul>
+        </div>
+
+        <!-- Information -->
+        <div class="footer-col">
+            <h3>Infomation</h3>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Our Stories</a></li>
+                <li><a href="#">Size Guide</a></li>
+                <li><a href="#">Contact us</a></li>
+                <li><a href="#">Career</a></li>
+                <li><a href="#">My Account</a></li>
+            </ul>
+        </div>
+
+        <!-- Right Side Info -->
+        <div class="footer-col brand-col">
+            <h1 class="brand">Modave</h1>
+
+            <p class="address">
+                Oak St. Crystal Lake, IL 60014 549
+            </p>
+
+            <div class="direction">
+                ↗ GET DIRECTION
+            </div>
+
+            <div class="contact-info">
+                <p>themesflat@gmail.com 📧</p>
+                <p>315-666-6688 📞</p>
+            </div>
+
+            <div class="social-row">
+                <div class="icon">📌</div>
+                <div class="icon">🛒</div>
+                <div class="icon">🎵</div>
+                <div class="icon">📸</div>
+                <div class="icon">✖</div>
+                <div class="icon">👍</div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="payment-icons">
+            <img src="discover.png" alt="">
+            <img src="visa.png" alt="">
+            <img src="paypal.png" alt="">
+            <img src="amex.png" alt="">
+        </div>
+
+        <div class="language">
+            English ▼ &nbsp; 🇺🇸 USD ▼
+        </div>
+
+        <div class="copy">
+            .Modave. All Rights Reserved 2024©
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

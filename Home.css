@@ -1,0 +1,505 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    
+}
+.slider-container{
+    width: 100%;
+    height: 90vh;
+    background-image:
+        linear-gradient(40deg,rgba(0,0,0,0.7)),
+        url("");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.slider-container h1{
+    color: yellowgreen;
+    font-size: 45px;
+    font-family:'Times New Roman', Times, serif;
+}
+.slider-container div{
+    color: rgb(180, 176, 176);
+    font-size: 13px;
+    font-family:'Times New Roman', Times, serif;
+    
+    width: 1000px;
+    text-align: center;
+    margin: 30px auto
+}
+.slider-description-container{
+    width: 10px;
+}
+
+.top-picks{
+    margin: 50px 400px 50px auto;
+    color: rgb(83, 87, 91);
+    width: 450px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+.men-women-kids{
+    display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  position: relative;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+.men-women-kids a{
+    text-decoration: none;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 116px;
+}
+.men{
+    width: 300px;
+  border-radius: 10px;
+  display: block;
+}
+.men img{
+    width: 300px;
+    border-radius: 10px;
+}
+
+.women{
+    width: 300px;
+  border-radius: 10px;
+  display: block;
+}
+.women img{
+    width: 300px;
+    border-radius: 10px;
+}
+.kids{
+    width: 300px;
+  border-radius: 10px;
+  display: block;
+}
+.kids img{
+    width: 300px;
+    border-radius: 10px;
+}
+.product-promotion{
+    width: 1000px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 30px auto
+}
+.nw-arr{
+    margin: 30px 400px  auto;
+    color: rgb(47, 51, 54);
+    text-align: center;
+}
+.product-promotion img{
+    width: 500px;
+}
+.promo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 600px;
+}
+
+.promo h2{
+    /* color: blue; */
+    font-size: 40px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+
+
+.promo p{
+    /* color: white; */
+    font-size: 20px;
+    font-family:'Times New Roman', Times, serif;
+    
+    width: 500px;
+    text-align: center;
+    margin: 30px auto
+}
+.image img{
+    width: 500px;
+    height: 600px;
+
+}
+.image img:hover{
+    transform: scale(1.1);
+    transition: 0.8s;
+    cursor: pointer;
+   content: url("");
+}
+.new-arrivals {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  position: relative;
+  margin-left: 20px;
+}
+
+.new-arraval-image1 img {
+  width: 300px;
+  border-radius: 10px;
+  display: block;
+}
+
+.discount-badge1 {
+  position: absolute;
+  top: 200px;
+  left: 50px;
+  color: yellow;
+  text-align: center;
+  padding: 10px 0;
+  border-radius: 50%;
+  font-size: 100px;
+}
+
+.sliding-text1 {
+  position: absolute;
+  top: 7px;
+  left: 0;
+  width: 300px;
+  overflow: hidden;
+  background-color: rgb(133, 189, 253);
+  padding: 10px 0;
+  text-align: center;
+  white-space: nowrap;
+  color: white;
+}
+
+.sliding-text1 .slide-inner1 {
+  display: inline-flex;
+  width: max-content;
+  animation: ultraSlide 12s linear infinite;
+}
+
+.sliding-text1 .slide-inner1 span {
+  display: inline-block;
+  padding-right: 10px;
+  font-size: 24px;
+}
+
+@keyframes ultraSlide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-33.333%);
+  }
+}
+
+.new-arraval-image1 img:hover {
+  content: url("https://img.kwcdn.com/product/fancy/0c7fd55f-1d4e-4d4c-9d01-f70e3d4f7dde.jpg?imageView2/2/w/800/q/70/format/avif");
+}
+
+
+
+.new-arraval-image2 img{
+     width: 300px;
+     border-radius: 10px;
+}
+
+.sliding-text2{
+    position: absolute;
+    top: 7px;
+    right: 11px;
+    color: red;
+    width: 300px;
+    text-align: center;
+    background-color: rgb(133, 189, 253);
+    padding: 10px 0px;
+    white-space: nowrap;
+    overflow: hidden;
+    color: white;
+}
+.sliding-text2 .slide-inner2 {
+  display: inline-flex;
+  width: max-content;
+  animation: ultraSlide 12s linear infinite;
+}
+.sliding-text2 .slide-inner2 span {
+  display: inline-block;
+  padding-right: 10px;
+  font-size: 24px;
+}
+.discount-badge2{
+    position: absolute;
+    top: 200px;
+    left: 350px;
+    color: yellow;
+    text-align: center;
+    padding: 10px 0px;
+    border-radius: 50%;
+    font-size: 100px;
+}
+.new-arraval-image2 img:hover{
+   content: url("https://img.kwcdn.com/product/open/606448bfec624a4c978aefc357ab5711-goods.jpeg?imageView2/2/w/800/q/70/format/avif");
+}
+.new-arraval-image3 img{
+    width: 300px;
+    border-radius: 10px;
+}
+.discount-badge3{
+    position: absolute;
+    top: 200px;
+    right: 350px;
+    color: white;
+    text-align: center;
+    padding: 10px 0px;
+    border-radius: 50%;
+    font-size: 100px;
+}
+.sliding-text3{
+    position: absolute;
+    top: 7px;
+    left: 311px;
+    color: white;
+    width: 300px;
+    text-align: center;
+    background-color: rgb(133, 189, 253);
+    padding: 10px 0px;
+    overflow: hidden;
+  white-space: nowrap;   /* required for sliding */
+}
+.sliding-text3 .slide-inner3 {
+  display: inline-flex;
+  width: max-content;
+  animation: ultraSlide 12s linear infinite;
+}
+.sliding-text3 .slide-inner3 span {
+  display: inline-block;
+  padding-right: 10px;
+  font-size: 24px;
+}
+.new-arraval-image3 img:hover{
+    content: url("https://img.kwcdn.com/product/fancy/6baffe7d-7f49-4c2d-b4b9-0c6e90fc5c1a.jpg?imageView2/2/w/800/q/70/format/avif");
+}
+.new-arraval-image4 img{
+    width: 300px;
+    border-radius: 10px;
+}
+.discount-badge4{
+    position: absolute;
+    top: 200px;
+    right: 50px;
+    color: white;
+    text-align: center;
+    padding: 10px 0px;
+    border-radius: 50%;
+    font-size: 100px;
+}
+.sliding-text4{
+    position: absolute;
+    top: 7px;
+    left: 623px;
+    color: white;
+    width: 300px;
+    text-align: center;
+    background-color: rgb(133, 189, 253);
+    padding: 10px 0px;
+    overflow: hidden;
+  white-space: nowrap;   /* required for sliding */
+}
+.sliding-text4 .slide-inner4 {
+  display: inline-flex;
+  width: max-content;
+  animation: ultraSlide 12s linear infinite;
+}
+.sliding-text4 .slide-inner4 span {
+  display: inline-block;
+  padding-right: 10px;
+  font-size: 24px;
+}
+.dec-new{
+    margin: 50px 400px 50px auto;
+    color: rgb(33, 35, 37);
+    width: 400px;
+    text-align: center;
+}
+.kids-section{
+   margin: 100px 400px 100px auto;
+   color: rgb(33, 35, 37);
+   width: 500px;
+   text-align: center;
+}
+.kids-section p{
+    padding: 10px 0px;
+}
+.women-winter1 img{
+    width: 410px;
+    border-radius: 10px;
+}
+.women-winter1 h2{
+    font-size: smaller;
+    position: absolute;
+    top: 7px;
+    left: 0px;
+    color: white;
+    width: 100px;
+    text-align: center;
+    background-color: black;
+    padding: 10px 0px;
+    border-radius: 50%;
+
+}
+.women-winter1 img:hover{
+    content: url("https://img.kwcdn.com/product/fancy/44fb25d0-ea89-46b5-9e59-91133a2350ce.jpg?imageView2/2/w/800/q/70/format/avif");
+    
+}
+.women-winter2 img{
+     width: 410px;
+     border-radius: 10px;
+}
+.women-winter2 h2{
+    font-size: smaller;
+    position: absolute;
+    top: 7px;
+    right: 11px;
+    color: white;
+    width: 100px;
+    text-align: center;
+    background-color: black;
+    padding: 10px 0px;
+    border-radius: 50%;
+}
+.women-winter2 img:hover{
+   content: url("https://img.kwcdn.com/product/fancy/7b9f89f6-0684-4d76-82aa-a959c3aea013.jpg?imageView2/2/w/800/q/70/format/avif");
+}
+.women-winter3 img{
+    width: 410px;
+    border-radius: 10px;
+}
+.women-winter3 h2{
+    font-size: smaller;
+    position: absolute;
+    border-radius: 50%;
+    top: 7px;
+    left: 421px;
+    color: white;
+    width: 100px;
+    text-align: center;
+    background-color: black;
+    padding: 10px 0px;
+}
+.women-winter3 img:hover{
+    content: url("https://img.kwcdn.com/product/fancy/b3d42580-a03a-418c-9dfe-73c2b58c62f3.jpg?imageView2/2/w/800/q/70/format/avif");
+}
+
+.hr{
+    margin: 60px;
+}
+.customer-view{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin: 100px 400px 100px auto;
+    color: rgb(33, 35, 37);
+    width: 1000px;
+    text-align: center;
+    /* position:; */
+}
+.customer-reviews{
+    text-align: center;
+    color:gray;
+    display: flex;
+    flex-direction: column;
+}
+.customer-view img{
+    /* position: absolute; */
+    margin-bottom: 100px ;
+    margin-left: 100px;
+    color: rgb(33, 35, 37);
+    width: 400px;
+    text-align: center;
+}
+.customer-view p{
+    /* position: absolute; */
+    
+    color: rgb(33, 35, 37);
+    width: 800px;
+    text-align: center;
+    font-size: 19px;
+}
+
+.slider-wrapper {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  border: 1px solid black;
+}
+
+.slider-text {
+  display: inline-block;
+  animation: slide 20s linear infinite;
+}
+
+.slider-text span {
+  padding-right: 25px;
+  color: black;
+  font-size: 24px;
+}
+
+
+@keyframes slide {
+  from {
+    transform: translateX(0%);
+  }
+  to{
+    transform: translateX(-10%);
+  }
+  
+ 
+  
+}
+.sliding-text {
+  position: absolute;      /* keep your h2 in place */
+  top: 7px;
+  left: 0;
+  width: 300px;            /* same as image width */
+  height: 50px;            /* optional, just for visual alignment */
+  overflow: hidden;        /* hide overflowing text */
+  background-color: rgb(133, 189, 253);
+  padding: 10px 0;
+  white-space: nowrap;     /* keep text in a single line */
+  text-align: center;
+  color: white;
+}
+
+.sliding-text .slide-inner {
+  display: inline-flex;
+  width: max-content;      /* width grows to fit all 3 spans */
+  animation: ultraSlide 12s linear infinite; /* adjust speed here */
+}
+
+.sliding-text .slide-inner span {
+  display: inline-block;
+  padding-right: 50px;     /* spacing between repeats */
+  font-size: 24px;         /* adjust text size */
+}
+
+/* Ultra-smooth infinite slide */
+@keyframes ultraSlide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-33.333%); /* shift exactly 1 copy width */
+  }
+}
+
+
+
+

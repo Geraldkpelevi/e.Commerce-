@@ -1,0 +1,113 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header{
+    height: 80px;
+    background-color: black;
+    font-family: cursive;
+}
+#navbar{
+    height: 100%;
+    display: grid;
+    grid-template-columns: 40% 60%;
+   
+}
+#brandName{
+    text-decoration: none;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    color: lightsalmon;
+    
+}
+#brandName:hover{
+    color: greenyellow;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+#menus{
+    
+    height: 100%;
+   display: flex;
+   justify-content: flex-end;
+   align-items: center;
+   text-decoration: none;
+}
+#menus a{
+    margin: 0px 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+#menus a:hover{
+    color: greenyellow;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+#menus button{
+    margin: 0px 50px;
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+    border: none;
+    font-size: 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.cart-container{
+    width: 1000px;
+    height: 400px;
+    margin: 50px auto;
+    display: grid;
+    flex-direction: column;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px black;
+    grid-template-rows: 15% 85%;
+    
+}
+.card-header{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: rgb(245, 157, 157);
+    box-shadow: 0px 0px 5px black;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+.card-header h2{
+    font-size: 21px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(128, 0, 0);
+}
+.card-header div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cart-body{
+    overflow-y: auto;
+}
+.cartFlexContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cart-total-container {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; /* move total to the right */
+    margin-top: 20px;
+    padding-right: 20px;
+}
+
+.cart-total-container h2 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+

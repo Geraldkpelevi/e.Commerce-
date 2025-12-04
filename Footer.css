@@ -1,0 +1,160 @@
+.footer {
+    z-index: 5;
+    background: #111;
+    color: white;
+    padding: 70px 60px 20px;
+    font-family: "Inter", sans-serif;
+}
+
+.footer-wrapper {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr 1fr;
+    gap: 80px;
+}
+
+.footer-col h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #eee;
+    font-size: 16px;
+}
+
+.newsletter .subtext {
+    margin: 10px 0 20px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* EMAIL BOX */
+.email-box {
+    margin-top: 20px;
+    width: 100%;
+    padding: 15px 15px;
+    border: 2px solid #555;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.email-box .ltr {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.email-box input {
+    width: 100%;
+    border: none;
+    background: none;
+    outline: none;
+    font-size: 16px;
+    color: #fff;
+}
+
+.arrow-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 20px;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+/* Terms */
+.terms {
+    margin-top: 12px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.terms a {
+    color: white;
+    text-decoration: underline;
+}
+
+.terms-box {
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    background: white;
+    margin-left: 10px;
+}
+
+/* Brand Section */
+.brand {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.address {
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+.direction {
+    margin: 10px 0 20px;
+    font-size: 16px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.social-row {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 2px solid #777;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+/* BOTTOM BAR */
+.bottom-bar {
+    border-top: 1px solid #333;
+    margin-top: 60px;
+    padding-top: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.payment-icons img {
+    height: 35px;
+    margin-right: 12px;
+}
+
+.language {
+    font-size: 16px;
+}
+
+.copy {
+    font-size: 16px;
+    opacity: 0.8;
+}
